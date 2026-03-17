@@ -1,0 +1,35 @@
+const motivationalQuotes: string[] = [
+    "Start where you are. Use what you have. Do what you can.",
+    "Discipline beats motivation when motivation fades.",
+    "Small progress every day adds up to big results.",
+    "Success is built on consistency, not intensity.",
+    "Don’t wait for opportunity. Create it.",
+    "Your only limit is your mindset.",
+    "Focus on becoming better, not just busy.",
+    "Dream big, start small, act now.",
+    "You don’t have to be perfect, just consistent.",
+    "Hard work compounds like interest.",
+    "Push yourself, because no one else will do it for you.",
+    "Comfort zones kill growth.",
+    "Do it scared, but do it anyway.",
+    "The pain of discipline is better than the pain of regret.",
+    "Winners execute, losers procrastinate.",
+    "Your future is created by what you do today.",
+    "Success doesn’t come from what you do occasionally, but what you do consistently.",
+    "Stay focused and never settle.",
+    "If it was easy, everyone would do it.",
+    "Be stronger than your excuses.",
+    "Work in silence, let results make noise.",
+    "Growth begins where comfort ends.",
+    "Make yourself proud.",
+    "Consistency turns average into excellence.",
+    "You are one decision away from a different life.",
+    "Action is the foundational key to success.",
+    "Don’t limit your challenges, challenge your limits.",
+    "Results happen over time, not overnight.",
+    "The best investment is in yourself.",
+    "Stay hungry, stay foolish."
+];
+
+
+export default motivationalQuotes;
