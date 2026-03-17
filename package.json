@@ -1,0 +1,25 @@
+{
+  "name": "nmn_quotes",
+  "version": "1.0.0",
+  "description": "if you feel demotivated then use this package for finding motivational quotes",
+  "keywords": [
+    "motivation"
+  ],
+  "license": "ISC",
+  "author": "Naman Mittal",
+  "type": "module",
+  "types": "build/index.d.ts",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "rimraf build && tsc",
+    "start": "node build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
